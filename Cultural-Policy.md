@@ -1,1 +1,3 @@
-Welcome to the Project---Entreprenuerism-Ethics wiki!
+# Core Values
+## Motivation
+### Summary
