@@ -1,12 +1,6 @@
-# Compnay Name
+# Company Name & Long-term vison statement
 
-## Long-term vison statement
-
-### External Opportunities
-
-####Teams
+## External Opportunities & Teams
 
 
-#####Strategy
-
-######Slogan
+### Strategy & Slogan
