@@ -1,1 +1,12 @@
-Welcome to the Project---Entreprenuerism-Ethics wiki!
+# Compnay Name
+
+## Long-term vison statement
+
+### External Opportunities
+
+####Teams
+
+
+#####Strategy
+
+######Slogan
