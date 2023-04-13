@@ -1,1 +1,1 @@
-Welcome to the Project---Entreprenuerism-Ethics wiki!
+Welcome to the Home page for {company Name}
