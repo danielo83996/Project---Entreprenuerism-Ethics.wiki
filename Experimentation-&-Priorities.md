@@ -1,5 +1,5 @@
 # experimentation-
-**1. increase user base in the next semester*> 
+**1. increase user base in the next semester*
 in order to increase our user base we plan on focusing on personalization and preferences of users, wit the idea being that adding features users prefer we can increase our daily usage. we will put together a group 100 users and give them around a week to tryout our product so they become as familiar as they can with out product.
 	
 	
