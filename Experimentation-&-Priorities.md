@@ -1,7 +1,7 @@
 # experimentation-
 **1. increase user base in the next semester** 
 
-in order to increase our user base we plan on focusing on personalization and preferences of users, wit the idea being that adding features users prefer we can increase our daily usage. we will put together a group 100 users targeting people who use qr codes for events, social media platforms, or websites, and give them around a week to tryout our product so they become as familiar as they can with out product. we will then give then provide the group with a remote survey/feedback form in order to get a feel of what the users would want for this app. We will present the users with some of the following questions:
+in order to increase our user base we plan on focusing on personalization and preferences of users, with the idea being that adding features users prefer we can increase our daily usage. we will put together a group 100 users targeting people who use qr codes for events, social media platforms, or websites, and give them around a week to tryout our product so they become as familiar as they can with out product. we will then give then provide the group with a remote survey/feedback form in order to get a feel of what the users would want for this app. We will present the users with some of the following questions:
 
 * How often do you use QR codes in your daily life?
 * Would you like the ability to customize the appearance of your QR code 
