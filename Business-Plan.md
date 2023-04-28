@@ -1,6 +1,15 @@
 # Company Name & Long-term vison statement
-company name: QR maker
+**company name:** 
 
+QR maker
+
+**goals:**
+
+-the goals of our company is to create a contactless, faster, and inexpensive way to give access to people to share websites, events, or social media platforms. 
+
+-letting people learn more about QR codes
+
+-giving people a better analytical tools to better understand the traffic going towards their platform.
 
 ## External Opportunities & Teams
 
