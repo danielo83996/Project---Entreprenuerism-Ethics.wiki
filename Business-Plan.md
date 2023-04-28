@@ -29,6 +29,7 @@ a couple of ideas we have for external opportunities is co-develop with a smartp
 **Team Members:**
 * Daniel Ortega
 
+![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/IMG_0450.JPG)
 
 
 ### Strategy & Slogan
