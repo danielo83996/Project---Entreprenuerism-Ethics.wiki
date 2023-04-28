@@ -78,6 +78,14 @@ Ibrahim is head of the cultural coordination. He believes the important part of 
 
 **Case Study:**
 
+-QR Code Generator
+
+https://www.qr-code-generator.com/free-generator/?gclid=Cj0KCQjw3a2iBhCFARIsAD4jQB1ahTvk8o2CaXq6E7TZvjTwPZf7k7uqqtXKHnkUdF9zIJyHYao9ahgaAo37EALw_wcB&campaignid=9765521724&adgroupid=106561035304&cpid=a64f8500-d236-443c-961c-a78e4b667661&gad=1&gclid=Cj0KCQjw3a2iBhCFARIsAD4jQB1ahTvk8o2CaXq6E7TZvjTwPZf7k7uqqtXKHnkUdF9zIJyHYao9ahgaAo37EALw_wcB
+
+* QR Code Generator is one of our close competitors in the market they just like us generate QR codes for people and allow user to track scans and print them out for over 10M users for free.
+* QR Code Generator was started in September 30, 2020
+* what we can learn from our competitors is to introduce innovative ideas when it comes to success of business, such as we see the customization of the QR codes can lead to more users.
+* how we could differentiate is not just by changing the color of the QR but the design and the shape of the QR, also we can provide users an easier way to track the engagement and effectiveness of the QR code.
 
 
 **Slogan:**
