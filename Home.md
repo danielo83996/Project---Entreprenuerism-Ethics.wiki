@@ -1,1 +1,1 @@
-Welcome to the Home page for {company Name}
+Welcome to the Home page for QR maker
