@@ -11,6 +11,14 @@ QR maker
 
 -giving people a better analytical tools to better understand the traffic going towards their platform.
 
+**Where the Idea Came From:**
+
+the idea came from the COVID pandemic which limited the contact other people can have from one another, and we see restaurants and other places introduce QR codes to the general public to reduce contact. so we over here at QR maker decided to build on this and decide to take the direction into QR codes and drop paper invitationals or hyperlinks, and since more and more people are carrying around smartphones we find the time to be more than ideal to implement our app. now normal people can have a better understanding of the traffic going towards their social media, or small business.
+
+**Purpose, Values and Mission**
+
+
+
 ## External Opportunities & Teams
 
 
