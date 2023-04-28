@@ -42,10 +42,13 @@ Nathan is a full-time student at CSUEB studying computer science, and is head of
 
 ![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/Screenshot%202023-04-28%20144308.png)
 
+Jefferson is also a full-time CSUEB student who is a businessman and plans out our objectives and goals alongside with Daniel. Although he is limited with his experience he uses his ability to assess the market, and then develop our goals that are measurable for our organization.
+
 * Ibrahim Baig
 
 ![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/Screenshot%202023-04-28%20144308.png)
 
+Ibrahim is head of the cultural coordination. He believes the important part of any business is the culture and chimes in to make sure the company is functioning based on our core set of values. his goals is to help the company provide a good service to customers and have their trust.
 
 
 ### Strategy & Slogan
