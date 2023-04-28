@@ -36,7 +36,7 @@ Daniel is a programmer who is passionate about teaching others the power of QR c
 
 ![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/Screenshot%202023-04-28%20143555.png)
 
-Nathan is a full-time student at CSUEB studying computer science, and is head of our ethics board. 
+Nathan is a full-time student at CSUEB studying computer science, and is head of our ethics board. he focuses on the importance of safety and efficiency on the consumers end. Nathan asses all the information about our business plan and then determines whether it matches with our goals, and addresses violations and guides us towards being more ethical. moreover, Nathan takes on as cultural coordinator to implements core values in our visions.
 
 * Jefferson Ly
 
