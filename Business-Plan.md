@@ -1,7 +1,7 @@
 # Company Name & Long-term vison statement
 **company name:** 
 
-QR maker
+GenQRTech
 
 **goals:**
 
