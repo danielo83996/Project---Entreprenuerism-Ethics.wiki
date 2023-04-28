@@ -31,15 +31,21 @@ a couple of ideas we have for external opportunities is co-develop with a smartp
 
 ![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/Screenshot%202023-04-28%20143950.png)
 
-
+Daniel is a programmer who is passionate about teaching others the power of QR codes. He is currently a CSUEB part-time student studying computer science. Daniel is one of the founders of QR makers and serves as the businessman of the company. his role is meant to keep the company ahead of its goals/ objectives, and to make sure that the momentum of the business continues. In addition to handling the business side Daniel is active in making sure the experimentation of the business plan are successfully implemented.
 * Nathan Bredenberg
+
 ![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/Screenshot%202023-04-28%20143555.png)
 
+Nathan is a full-time student at CSUEB studying computer science, and is head of our ethics board. 
 
 * Jefferson Ly
 
+![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/Screenshot%202023-04-28%20144308.png)
 
 * Ibrahim Baig
+
+![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/Screenshot%202023-04-28%20144308.png)
+
 
 
 ### Strategy & Slogan
@@ -66,6 +72,10 @@ a couple of ideas we have for external opportunities is co-develop with a smartp
 	1. reduce QR qeneration time by 10%
 	2. optimize UI and improve it within the next quarter
 	3. reduce app battery usage by 20%
+
+**Case Study:**
+
+
 
 **Slogan:**
 
