@@ -28,7 +28,7 @@ a couple of ideas we have for external opportunities is co-develop with a smartp
 
 **Team Members:**
 * Daniel Ortega
-![](https://imgur.com/a/y0NOMI2)
+
 
 
 ### Strategy & Slogan
