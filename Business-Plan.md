@@ -17,7 +17,10 @@ the idea came from the COVID pandemic which limited the contact other people can
 
 **Purpose, Values and Mission**
 
+the purpose of QR maker is to create a faster, and more efficient way to access anything. and we value security, simplicity, and privacy for our users because QR codes could be vulnerable to hackers. two questions that the guides our startup's choices is:
 
+1. How can we retain our target audience?
+2. are we making things easier for our users?
 
 ## External Opportunities & Teams
 
@@ -46,3 +49,7 @@ the idea came from the COVID pandemic which limited the contact other people can
 	1. reduce QR qeneration time by 10%
 	2. optimize UI and improve it within the next quarter
 	3. reduce app battery usage by 20%
+
+**Slogan:**
+
+"Make it easier"
