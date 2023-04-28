@@ -26,6 +26,11 @@ the purpose of QR maker is to create a faster, and more efficient way to access 
 
 a couple of ideas we have for external opportunities is co-develop with a smartphone company, having it so that when a user purchases that smartphone our app comes pre-installed in their phone, or even partner with restaurants to offer coded menus. As far as funding we plan on getting most of it from bank loans because we believe fully here at QR maker that we can repay our loans, and we plan on using Angel Investors to acquire more money as well since we can sell the individuals on the growth potential for our business and a contact free way of accessing events, and platforms.
 
+**Team Members:**
+* Daniel Ortega
+![](https://imgur.com/a/y0NOMI2)
+
+
 ### Strategy & Slogan
 
 
