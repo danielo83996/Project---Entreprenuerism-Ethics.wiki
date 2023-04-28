@@ -33,7 +33,13 @@ a couple of ideas we have for external opportunities is co-develop with a smartp
 
 
 * Nathan Bredenberg
+![](https://github.com/danielo83996/Project---Entreprenuerism-Ethics/blob/main/images/Screenshot%202023-04-28%20143555.png)
 
+
+* Jefferson Ly
+
+
+* Ibrahim Baig
 
 
 ### Strategy & Slogan
