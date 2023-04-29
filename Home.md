@@ -1,1 +1,1 @@
-Welcome to CS230 Group 1 Wiki for Entrepreneurism & Ethics! You can watch our Youtube presentation here: 
+Welcome to CS230 Group 1 Wiki for Entrepreneurism & Ethics! You can watch our Youtube presentation here: https://www.youtube.com/watch?v=s_ol8KAxtfQ
