@@ -1,4 +1,3 @@
-# Item 1: Business Plan
 ## A. Company Name
 ### GenQRTech
 
